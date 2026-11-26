@@ -1,0 +1,6 @@
+{
+  "name": "LokaPustaka — Perpustakaan Digital",
+  "description": "Website perpustakaan digital ramah pemula untuk mencari, membaca, dan menambahkan koleksi buku serta arsip skripsi secara terstruktur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
